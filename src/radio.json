@@ -1,0 +1,30 @@
+{
+    "moe":{
+        "title": "listen.moe",
+        "url": "async:https://listen.moe/opus"
+    },
+    "fairchild_r1":{
+        "title": "Fairchild FM96.1 - Vancouver",
+        "url": "rtmp://wm7.eseenet.com/radio/fm961.stream"
+    },
+    "fairchild_r2":{
+        "title": "Fairchild AM1470 - Vancouver",
+        "url": "rtmp://wm7.eseenet.com/radio/am1470.stream"
+    },
+    "virgin":{
+        "title": "Virgin Radio - Vancouver",
+        "url": "http://17853.live.streamtheworld.com/CFBTFM_SC"
+    },
+    "qmfm":{
+        "title": "QMFM - Vancouver",
+        "url": "http://19253.live.streamtheworld.com/CHQMFMAAC_SC"
+    },
+    "cbc_r1":{
+        "title": "CBC Radio One Vancouver",
+        "url": "http://cbc_r1_vcr.akacast.akamaistream.net/7/723/451661/v1/rc.akacast.akamaistream.net/cbc_r1_vcr"
+    },
+    "cbc_r2":{
+        "title": "CBC Radio Two Vancouver",
+        "url": "http://cbc_r2_vcr.akacast.akamaistream.net/7/773/451661/v1/rc.akacast.akamaistream.net/cbc_r2_vcr"
+    }
+}

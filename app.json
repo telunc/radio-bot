@@ -1,0 +1,8 @@
+{
+  "name": "Radio Discord Bot",
+  "description": "A Discord bot for streaming radio",
+  "repository": "https://github.com/yourusername/radio-discord-bot",
+  "logo": "http://node-js-sample.herokuapp.com/node.svg",
+  "keywords": ["discord", "bot", "radio"],
+  "image": "heroku/nodejs"
+}

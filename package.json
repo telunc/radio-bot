@@ -1,0 +1,35 @@
+{
+  "name": "radio-canada",
+  "bot": "Radio Canada",
+  "version": "1.0.0",
+  "description": "A Discord Radio Bot",
+  "engines": {
+    "node": "7.10.0"
+  },
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node --optimize_for_size src/main.js"
+  },
+  "dependencies": {
+    "bufferutil": "^3.0.0",
+    "config": "^1.25.1",
+    "discord.js": "github:telunc/discord.js#1e4b4a2",
+    "easy-table": "^1.1.0",
+    "erlpack": "github:hammerandchisel/erlpack",
+    "https": "^1.0.0",
+    "libsodium-wrappers": "^0.5.1",
+    "node-opus": "^0.2.6",
+    "opusscript": "0.0.3",
+    "split": "^1.0.0",
+    "uws": "^0.14.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://telunc@bitbucket.org/telunc/radiobot"
+  },
+  "keywords": [
+    "node",
+    "express"
+  ],
+  "license": "MIT"
+}
